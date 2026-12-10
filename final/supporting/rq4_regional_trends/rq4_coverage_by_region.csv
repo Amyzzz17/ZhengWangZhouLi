@@ -1,0 +1,8 @@
+Region,observed_months,first_month,last_month,total_capacity_gw,expected_months,missing_region_months
+Africa,48,2022-01-01,2025-12-01,44.88633,48,0
+Asia,48,2022-01-01,2025-12-01,205.45409999999998,48,0
+Europe,48,2022-01-01,2025-12-01,381.13642,48,0
+Latin America and Caribbean,48,2022-01-01,2025-12-01,113.63179,48,0
+Middle East,48,2022-01-01,2025-12-01,74.96363,48,0
+North America,48,2022-01-01,2025-12-01,3.86078,48,0
+Oceania,48,2022-01-01,2025-12-01,26.69333,48,0

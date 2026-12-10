@@ -1,0 +1,6 @@
+Metric,Value
+Matched source country-years,799.0
+Matched countries,205.0
+Spearman rank correlation,0.9967264014956877
+Median absolute percent difference (IRENA >= 0.1 GW),0.48802264502041126
+Share within 10% (IRENA >= 0.1 GW),97.22222222222221

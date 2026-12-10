@@ -1,0 +1,25 @@
+{
+  "query": [
+    {
+      "code": "Country/area",
+      "selection": {"filter": "all", "values": ["*"]}
+    },
+    {
+      "code": "Technology",
+      "selection": {"filter": "item", "values": ["4"]}
+    },
+    {
+      "code": "Data Type",
+      "selection": {"filter": "item", "values": ["1"]}
+    },
+    {
+      "code": "Grid connection",
+      "selection": {"filter": "item", "values": ["0"]}
+    },
+    {
+      "code": "Year",
+      "selection": {"filter": "item", "values": ["21", "22", "23", "24"]}
+    }
+  ],
+  "response": {"format": "csv"}
+}

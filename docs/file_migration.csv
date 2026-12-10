@@ -1,0 +1,101 @@
+source,old_path,status,template_path,note
+github/main@929dd0c,Results/fig1/figure1_capacity_map_2025.png,final,final/figures/overview/export_capacity_map_2025.png,"Slide 1, high-resolution source for the slide crop"
+github/main@929dd0c,Results/Figure_2_Regional_Export_Value_2022_2025.png,final,final/figures/overview/regional_monthly_export_value.png,"Slide 3, USD"
+github/main@929dd0c,Results/Fig3/Figure_3_Regional_Export_Capacity_2022_2025.png,final,final/figures/overview/regional_monthly_export_capacity.png,"Slide 3, GW equivalent"
+github/main@929dd0c,solar_four_regressions_2022_2025.png,final,final/figures/rq1_market_size/rq1_gdp_population_regressions.png,Report four-panel figure; the two slide crops come from the deck
+github/main@929dd0c,Results/Solar_Radiation_All_Products/solar_radiation_all_products_2022_2025.png,final,final/figures/rq2_solar_resource/rq2_irradiation_by_year.png,"Slide 6, all PV products"
+github/main@929dd0c,Results/Solar_Radiation_All_Products/solar_radiation_all_products_adjusted.png,final,final/figures/rq2_solar_resource/rq2_adjusted_irradiation.png,"Slide 8, all PV products"
+github/main@929dd0c,Results/region_monthly_panel_capacity.png,final,final/figures/rq4_regional_trends/rq4_monthly_panel_capacity.png,Regional panel-export series
+github/main@929dd0c,Results/region_slope_comparison.png,final,final/figures/rq4_regional_trends/rq4_regional_trend_estimates.png,"Slide 14, panels only"
+github/main@929dd0c,solar_regression_results_2022_2025.csv,final,final/tables/rq1_market_size/rq1_regression_results.csv,Four GDP and population models
+github/main@929dd0c,Results/fig1/figure1_robustness_map_2022_2025.png,supporting,final/supporting/overview/export_capacity_map_four_year_mean.png,
+github/main@929dd0c,Results/Solar_Radiation_All_Products/solar_radiation_all_products_diagnostic.png,supporting,final/supporting/rq2_solar_resource/rq2_model_diagnostics.png,
+github/main@929dd0c,data/Processed/Figure_2_Regional_Monthly_USD.csv,supporting,final/supporting/overview/regional_monthly_export_value.csv,
+github/main@929dd0c,data/Processed/figure_3_monthly_region_capacity.csv,supporting,final/supporting/overview/regional_monthly_export_capacity.csv,
+github/main@929dd0c,data/Processed/figure_3_annual_region_capacity_gw.csv,supporting,final/supporting/overview/regional_annual_export_capacity.csv,
+github/main@929dd0c,data/Processed/figure_3_robustness_complete_coverage.csv,supporting,final/supporting/overview/regional_capacity_complete_coverage.csv,
+github/main@929dd0c,data/Processed/figure_3_peak_month_comparison.csv,supporting,final/supporting/overview/regional_capacity_peak_months.csv,
+github/main@929dd0c,Scripts/Figure1.ipynb,reproduction,analysis/overview_export_capacity_map.ipynb,
+github/main@929dd0c,Scripts/Figure_2_Regional_Export_Value.ipynb,reproduction,analysis/overview_regional_export_value.ipynb,
+github/main@929dd0c,Scripts/Figure_3_Data_Preparation.ipynb,reproduction,analysis/overview_regional_export_capacity.ipynb,
+github/main@929dd0c,Scripts/Figure_3_Regional_Export_Capacity.ipynb,reproduction,analysis/overview_regional_export_capacity.ipynb,
+github/main@929dd0c,Scripts/Q1_GDP_pop.ipynb,reproduction,analysis/rq1_market_size.ipynb,
+github/main@929dd0c,Scripts/Solar_Radiation_All_Products.ipynb,reproduction,analysis/rq2_solar_resource.ipynb,
+github/main@929dd0c,Scripts/Model4_All_Region_Trend_Regression.ipynb,reproduction,analysis/rq4_regional_trends.ipynb,
+github/main@929dd0c,data/Raw/mart_solar_exports_full_release_monthly.csv,reproduction,data/raw/mart_solar_exports_full_release_monthly.csv,Exact input
+github/main@929dd0c,data/Raw/global_GDP.csv,reproduction,data/raw/world_bank_gdp_current_usd.csv,Exact input
+github/main@929dd0c,data/Raw/global_Pop.csv,reproduction,data/raw/world_bank_population.csv,Exact input
+github/main@929dd0c,data/Processed/solar_radiation_country_year.csv,reproduction,data/processed/nasa_power_solar_irradiation_country_year.csv,Retrieve pinned copy using data/README.md
+github/main@929dd0c,data/Processed/solar_radiation_country_year_2022_2025.csv,reproduction,data/processed/rq2_country_year_controls.csv,Retrieve pinned copy using data/README.md
+github/main@929dd0c,data/solarexport_data.csv,deduplicate,data/raw/mart_solar_exports_full_release_monthly.csv,Both public names have the same Git blob SHA
+github/main@929dd0c,README.md,reproduction,README.md,Replace the old exploratory index
+github/main@929dd0c,data/Metadata.md,reproduction,data/README.md,Consolidate metadata and provenance
+github/main@929dd0c,.gitignore,reproduction,.gitignore,Add macOS junk and local retrieval exclusions to the team ignore file
+github/main@929dd0c,.DS_Store,ignore,(remove from tracked files),OS metadata or empty-folder placeholder
+github/main@929dd0c,Scripts/.DS_Store,ignore,(remove from tracked files),OS metadata or empty-folder placeholder
+github/main@929dd0c,data/.DS_Store,ignore,(remove from tracked files),OS metadata or empty-folder placeholder
+github/main@929dd0c,Docs/.gitkeep,ignore,(remove from tracked files),OS metadata or empty-folder placeholder
+github/main@929dd0c,Docs/Solar_Radiation_All_Products.html,archive,archive/README.md,Earlier HTML export of the current model; the portable notebook is indexed as reproduction
+github/main@929dd0c,Docs/Solar_Radiation_Country_Year_Regression.html,archive,archive/README.md,See original at the pinned source commit
+github/main@929dd0c,Docs/TEAM CHARTER AGREEMENT.pdf,archive,archive/README.md,See original at the pinned source commit
+github/main@929dd0c,Results/Fig3/Figure_3_Regional_Export_Capacity_2022_2025.svg,archive,archive/README.md,Alternate format of slide 3 figure; the portable notebook regenerates SVG
+github/main@929dd0c,Results/Fig4/commoditycomp.png,archive,archive/README.md,See original at the pinned source commit
+github/main@929dd0c,Results/Fig4/valuecomp.png,archive,archive/README.md,See original at the pinned source commit
+github/main@929dd0c,Results/fig1/figure1_report.html,archive,archive/README.md,Early HTML export; the new map notebook regenerates HTML
+github/main@929dd0c,Scripts /working_data.html,archive,archive/README.md,See original at the pinned source commit
+github/main@929dd0c,Scripts/Figure4_high_low_countries.ipynb,archive,archive/README.md,See original at the pinned source commit
+github/main@929dd0c,Scripts/Solar_A2_ENVIRON712_ZhengWangZhouLi.html,archive,archive/README.md,See original at the pinned source commit
+github/main@929dd0c,Scripts/Solar_A2_ENVIRON712_ZhengWangZhouLi.ipynb,archive,archive/README.md,See original at the pinned source commit
+github/main@929dd0c,Scripts/Solar_Radiation_Country_Year_Regression.ipynb,archive,archive/README.md,See original at the pinned source commit
+github/main@929dd0c,Scripts/working_data.ipynb,archive,archive/README.md,See original at the pinned source commit
+github/main@929dd0c,data/Processed/annual_exports.csv,archive,archive/README.md,See original at the pinned source commit
+github/main@929dd0c,data/Processed/monthly_exports.csv,archive,archive/README.md,See original at the pinned source commit
+github/main@929dd0c,data/Processed/panels_processed.csv,archive,archive/README.md,See original at the pinned source commit
+github/main@929dd0c,data/Processed/solar_radiation_all_products_sample.csv,archive,archive/README.md,Prior saved RQ2 sample; the final notebook rebuilds the sample from frozen inputs
+github/main@929dd0c,data/Raw/ember_monthly_installed-capacity - Solar and wind - Netherlands - breakdown.csv,archive,archive/README.md,See original at the pinned source commit
+github/main@929dd0c,solar_country_averages.csv,archive,archive/README.md,Earlier 199-country export; final notebook regenerates the 197-country model sample
+github/main@929dd0c,solar_export_four_regressions.png,archive,archive/README.md,See original at the pinned source commit
+github/main@929dd0c,solar_region_averages.csv,archive,archive/README.md,Earlier region export; final notebook regenerates the corresponding region table
+original local checkout,Results/Fig3_InstalledCapacity/712Solar_PV_Final_Presentation_Revised  -  Repaired.pptx,final,final/documents/presentation.pptx,16-slide group presentation
+original local checkout,Results/Fig3_InstalledCapacity/Analytical Report 712L-2.docx,final,final/documents/analytical_report.docx,Updated group report
+original local checkout,Results/Fig3_InstalledCapacity/Figure_3_Lagged_Installed_Capacity_vs_All_PV_Exports.png,final,final/figures/rq3_installed_capacity/exports_vs_lagged_installed_capacity.png,"Slide 10, RQ3 all products"
+original local checkout,Results/Fig3_InstalledCapacity/Figure_3_Installed_Capacity_Source_Check.png,final,final/figures/rq3_installed_capacity/installed_capacity_source_comparison.png,"Slide 11, IRENA–Ember check"
+original local checkout,Results/Fig3_InstalledCapacity/Figure_3_summary_table.csv,final,final/tables/rq3_installed_capacity/annual_matched_sample.csv,Section 3.4 annual table
+original local checkout,Results/Fig3_InstalledCapacity/Figure_3_model_results.csv,final,final/tables/rq3_installed_capacity/model_estimates.csv,Main estimate and slide 11 sensitivities; alternate outcome is in supporting
+original local checkout,Results/Fig3_InstalledCapacity/Figure_3_source_validation_metrics.csv,final,final/tables/rq3_installed_capacity/installed_capacity_source_agreement.csv,Section 3.4 validity table
+original local checkout,Results/Fig3_InstalledCapacity/Figure_3_Model_Residual_Diagnostic.png,supporting,final/supporting/rq3_installed_capacity/residual_diagnostic.png,Slide 12 backup
+original local checkout,Results/Fig3_InstalledCapacity/Figure_3_model_results.csv,supporting,final/supporting/rq3_installed_capacity/alternative_export_value_estimate.csv,USD-outcome sensitivity
+original local checkout,Results/Fig3_InstalledCapacity/Figure_3_match_audit.csv,supporting,final/supporting/rq3_installed_capacity/installed_capacity_match_audit.csv,ISO3 match and coverage
+original local checkout,Results/Fig3_InstalledCapacity/Figure_3_product_scope_audit.csv,supporting,final/supporting/rq3_installed_capacity/export_product_scope_audit.csv,Included product scope
+original local checkout,Scripts/Figure_3_report.ipynb,reproduction,analysis/rq3_installed_capacity.ipynb,
+original local checkout,data/Raw/ember_yearly_solar_capacity_country_2021_2024.csv,reproduction,data/raw/ember_yearly_solar_capacity_country_2021_2024.csv,
+original local checkout,data/Raw/irenastat_solar_pv_capacity_query.json,reproduction,data/queries/irenastat_solar_pv_capacity_query.json,
+original local checkout,data/Raw/irenastat_solar_pv_installed_capacity_2021_2024.csv,reproduction,data/raw/irenastat_solar_pv_installed_capacity_2021_2024.csv,Retrieve or copy the saved inputs following data/README.md
+original local checkout,data/Raw/irenastat_country_capacity_metadata_2026-09-28.json,reproduction,data/raw/irenastat_country_capacity_metadata_2026-09-28.json,Retrieve or copy the saved inputs following data/README.md
+original local checkout,Results/Fig3_InstalledCapacity/712.pptx,archive,archive/README.md,10-slide group deck with older results
+original local checkout,Results/Fig3_InstalledCapacity/712.before-rq3-update.pptx,archive,archive/README.md,Earlier RQ3 result
+original local checkout,Results/Fig3_InstalledCapacity/Analytical Report 712L-2.before-rq3-update.docx,archive,archive/README.md,Earlier RQ3 result
+original local checkout,Results/Fig3_InstalledCapacity/Figure_3_Lagged_Installed_Capacity_vs_Panel_Exports.*,archive,archive/README.md,Panels-only preliminary scope
+original local checkout,Results/Fig3_InstalledCapacity/RQ3_3.4_Presentation.pptx,archive,archive/README.md,Individual slide handoff
+original local checkout,Results/Fig3_InstalledCapacity/Figure_3_report.html,archive,archive/README.md,Notebook HTML snapshot
+original local checkout,Results/Fig3_InstalledCapacity/*.md,archive,archive/README.md,"Paste drafts, handoff notes and local checks"
+original local checkout,Results/RQ3_Handoff/,archive,archive/README.md,Individual Office and PDF handoffs
+original local checkout,Results/Executive_Summary_Draft.pdf,archive,archive/README.md,Standalone draft
+original local checkout,Results/EXECUTIVE_SUMMARY_DRAFT_TEXT.md,archive,archive/README.md,Draft source text
+original local checkout,"../China's Solar PV Exports, 2022–2025.pdf",archive,archive/README.md,Eight slides and older RQ2/RQ3 estimates
+original local checkout,Scripts/build_*.py,archive,archive/README.md,Earlier local build and handoff tools
+original local checkout,Scripts/check_rq3_integrity.py,archive,archive/README.md,Earlier local integrity checks
+original local checkout,Scripts/update_rq3_office_files.py,archive,archive/README.md,Earlier local report and deck update tool
+original local checkout,data/Processed/figure_3_country_year_installed_capacity.csv,archive,archive/README.md,Intermediate join regenerated in build
+original local checkout,data/Processed/figure_3_main_complete_coverage.csv,archive,archive/README.md,Intermediate modeling sample regenerated in build
+original local checkout,data/Processed/figure_3_unmatched_country_years.csv,archive,archive/README.md,Unmatched observations audit regenerated in build
+original local checkout,data/Processed/figure_3_preliminary_model_results.csv,archive,archive/README.md,Earlier model export
+original local checkout,data/Processed/figure_3_installed_capacity_source_validation.csv,archive,archive/README.md,Intermediate source comparison regenerated in build
+original local checkout,data/Processed/figure_3_year_summary.csv,archive,archive/README.md,Working export of the annual summary; use the final aggregate table
+derived for template,presentation.pptx,final,final/figures/rq1_market_size/rq1_country_level_gdp_population.png,Slide 4 cropped GDP/population figure
+derived for template,presentation.pptx,final,final/figures/rq1_market_size/rq1_region_level_gdp_population.png,Slide 5 cropped GDP/population figure
+derived for template,analysis/rq2_solar_resource.ipynb,final,final/tables/rq2_solar_resource/rq2_regression_results.csv,Slide 9 four models
+derived for template,analysis/rq2_solar_resource.ipynb,final,final/tables/rq2_solar_resource/rq2_annual_sample_summary.csv,Annual RQ2 matching summary
+derived for template,analysis/rq4_regional_trends.ipynb,final,final/tables/rq4_regional_trends/rq4_regional_trend_coefficients.csv,Regional trend coefficients
+derived for template,analysis/rq4_regional_trends.ipynb,final,final/tables/rq4_regional_trends/rq4_global_equal_slopes_test.csv,Global equal slopes test
+derived for template,presentation.pptx,final,final/tables/rq4_regional_trends/rq4_europe_asia_market_scale.csv,Slide 14 Europe–Asia comparison

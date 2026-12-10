@@ -1,0 +1,2 @@
+hypothesis,F_statistic,df_numerator,df_denominator,p_value,R_squared,adjusted_R_squared,n_region_month,n_regions,n_unique_months
+All regional monthly trend slopes are equal,57.43156632085277,6,47,5.639304606486724e-20,0.8935395176918203,0.8853239177709318,336,7,48
