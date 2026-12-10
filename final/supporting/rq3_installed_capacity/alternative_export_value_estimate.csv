@@ -1,0 +1,2 @@
+Model,Outcome,Installed-capacity source,Country-years,Countries,log1p installed-capacity slope,Clustered SE,95% CI low,95% CI high,p-value,R-squared
+Sensitivity: USD outcome,Export value (billion USD),IRENA,566,165,0.21860161348625207,0.028211659652327716,0.1628967160605547,0.27430651091194946,9.188082612492246e-13,0.5417283752392321

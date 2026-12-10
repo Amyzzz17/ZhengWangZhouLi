@@ -218,3 +218,12 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Submission layout
+.DS_Store
+.ipynb_checkpoints/
+.venv/
+data/raw/irenastat_country_capacity_metadata_2026-09-28.json
+data/raw/irenastat_solar_pv_installed_capacity_2021_2024.csv
+data/processed/nasa_power_solar_irradiation_country_year.csv
+data/processed/rq2_country_year_controls.csv
